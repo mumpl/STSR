@@ -1,0 +1,384 @@
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\appsettings.Development.json
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\appsettings.json
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Lab7.staticwebassets.runtime.json
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Lab7.staticwebassets.endpoints.json
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Lab7.exe
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Lab7.deps.json
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Lab7.runtimeconfig.json
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Lab7.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Lab7.pdb
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.GeneratedMSBuildEditorConfig.editorconfig
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.AssemblyInfoInputs.cache
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.AssemblyInfo.cs
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.csproj.CoreCompileInputs.cache
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.MvcApplicationPartsAssemblyInfo.cache
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.RazorAssemblyInfo.cache
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.RazorAssemblyInfo.cs
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\scopedcss\bundle\Lab7.styles.css
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\scopedcss\projectbundle\Lab7.bundle.scp.css
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.build.json
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.development.json
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\staticwebassets\msbuild.Lab7.Microsoft.AspNetCore.StaticWebAssets.props
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\staticwebassets\msbuild.Lab7.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\staticwebassets\msbuild.build.Lab7.props
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Lab7.props
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Lab7.props
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.pack.json
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.dll
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\refint\Lab7.dll
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.pdb
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.genruntimeconfig.cache
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\ref\Lab7.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Celebrities.config.json
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Azure.Core.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Azure.Identity.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.ClientModel.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Memory.Data.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Text.Json.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity.pdb
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.csproj.AssemblyReference.cache
+D:\6sem\PIS\Lab7\Lab7\obj\Debug\net8.0\Lab7.csproj.Up2Date
+D:\6sem\PIS\Lab7\Lab7\bin\Debug\net8.0\Photos\Celeberities.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\appsettings.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Photos\Celeberities.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.staticwebassets.endpoints.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Celebrities.config.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.staticwebassets.runtime.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.exe
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.deps.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.runtimeconfig.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.pdb
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Formats.Asn1.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity.pdb
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.csproj.AssemblyReference.cache
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.AssemblyInfoInputs.cache
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.AssemblyInfo.cs
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.RazorAssemblyInfo.cache
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.RazorAssemblyInfo.cs
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\scopedcss\bundle\Lab7.styles.css
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\scopedcss\projectbundle\Lab7.bundle.scp.css
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets\msbuild.Lab7.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets\msbuild.Lab7.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets\msbuild.build.Lab7.props
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Lab7.props
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Lab7.props
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.csproj.Up2Date
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\refint\Lab7.dll
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.pdb
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.genruntimeconfig.cache
+C:\Users\admin\Documents\уник\4 СЕМ\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\ref\Lab7.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\appsettings.Development.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\appsettings.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Photos\Celeberities.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Celebrities.config.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.staticwebassets.runtime.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.staticwebassets.endpoints.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.exe
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.deps.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.runtimeconfig.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Lab7.pdb
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Azure.Core.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Azure.Identity.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.ClientModel.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Memory.Data.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Text.Json.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\bin\Debug\net8.0\DAL_Celebrity.pdb
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.csproj.AssemblyReference.cache
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.GeneratedMSBuildEditorConfig.editorconfig
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.AssemblyInfoInputs.cache
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.AssemblyInfo.cs
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.csproj.CoreCompileInputs.cache
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.MvcApplicationPartsAssemblyInfo.cache
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.RazorAssemblyInfo.cache
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.RazorAssemblyInfo.cs
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.sourcelink.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\scopedcss\bundle\Lab7.styles.css
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\scopedcss\projectbundle\Lab7.bundle.scp.css
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.build.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.development.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.csproj.Up2Date
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\refint\Lab7.dll
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.pdb
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\Lab7.genruntimeconfig.cache
+D:\gg\Course3-master\ТПвИ\7 лаба\Lab7\Lab7\Lab7\obj\Debug\net8.0\ref\Lab7.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\appsettings.Development.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\appsettings.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Photos\Celeberities.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Lab7.staticwebassets.endpoints.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Celebrities.config.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Lab7.staticwebassets.runtime.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Lab7.exe
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Lab7.deps.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Lab7.runtimeconfig.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Lab7.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Lab7.pdb
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Azure.Core.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Azure.Identity.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.ClientModel.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Formats.Asn1.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Memory.Data.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Text.Json.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\DAL_Celebrity.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\DAL_Celebrity_MSSQL.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\DAL_Celebrity_MSSQL.pdb
+D:\БГТУ\V сем\СТСР\lab07\Lab7\bin\Debug\net8.0\DAL_Celebrity.pdb
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.csproj.AssemblyReference.cache
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.GeneratedMSBuildEditorConfig.editorconfig
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.AssemblyInfoInputs.cache
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.AssemblyInfo.cs
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.csproj.CoreCompileInputs.cache
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.MvcApplicationPartsAssemblyInfo.cache
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.RazorAssemblyInfo.cache
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.RazorAssemblyInfo.cs
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.sourcelink.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\scopedcss\bundle\Lab7.styles.css
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\scopedcss\projectbundle\Lab7.bundle.scp.css
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\staticwebassets.build.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\staticwebassets.development.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.csproj.Up2Date
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\refint\Lab7.dll
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.pdb
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\Lab7.genruntimeconfig.cache
+D:\БГТУ\V сем\СТСР\lab07\Lab7\obj\Debug\net8.0\ref\Lab7.dll

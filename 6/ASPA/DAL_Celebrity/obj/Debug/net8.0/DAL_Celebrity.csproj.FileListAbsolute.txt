@@ -1,0 +1,11 @@
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.deps.json
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.dll
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\bin\Debug\net8.0\DAL_Celebrity.pdb
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.GeneratedMSBuildEditorConfig.editorconfig
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.AssemblyInfoInputs.cache
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.AssemblyInfo.cs
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.csproj.CoreCompileInputs.cache
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.dll
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\obj\Debug\net8.0\refint\DAL_Celebrity.dll
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\obj\Debug\net8.0\DAL_Celebrity.pdb
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity\obj\Debug\net8.0\ref\DAL_Celebrity.dll

@@ -1,0 +1,17 @@
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\bin\Release\net8.0\DAL_Celebrity_MSSQL.deps.json
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\bin\Release\net8.0\DAL_Celebrity_MSSQL.runtimeconfig.json
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\bin\Release\net8.0\DAL_Celebrity_MSSQL.dll
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\bin\Release\net8.0\DAL_Celebrity_MSSQL.pdb
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\bin\Release\net8.0\DAL_Celebrity.dll
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\bin\Release\net8.0\DAL_Celebrity.pdb
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\DAL_Celebrity_MSSQL.csproj.AssemblyReference.cache
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\DAL_Celebrity_MSSQL.GeneratedMSBuildEditorConfig.editorconfig
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\DAL_Celebrity_MSSQL.AssemblyInfoInputs.cache
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\DAL_Celebrity_MSSQL.AssemblyInfo.cs
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\DAL_Celebrity_MSSQL.csproj.CoreCompileInputs.cache
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\DAL_Cele.76F26888.Up2Date
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\DAL_Celebrity_MSSQL.dll
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\refint\DAL_Celebrity_MSSQL.dll
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\DAL_Celebrity_MSSQL.pdb
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\DAL_Celebrity_MSSQL.genruntimeconfig.cache
+D:\УЧЁБА\3 курс\СТСР\6\ASPA\DAL_Celebrity_MSSQL\obj\Release\net8.0\ref\DAL_Celebrity_MSSQL.dll

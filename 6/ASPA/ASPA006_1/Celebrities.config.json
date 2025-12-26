@@ -1,0 +1,7 @@
+﻿{
+    "Celebrities": {
+        "PhotosFolder": "D:\\УЧЁБА\\3 курс\\СТСР\\6\\ASPA\\ASPA006_1\\Photos",
+        "ConnectionString": "Data source = LAPTOP; Initial Catalog = LES01; TrustServerCertificate=True; Integrated Security=True;"
+    }
+}
+

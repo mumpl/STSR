@@ -1,0 +1,28 @@
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/bin/Debug/net8.0/Test_ASPA005_3
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/bin/Debug/net8.0/Test_ASPA005_3.deps.json
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/bin/Debug/net8.0/Test_ASPA005_3.runtimeconfig.json
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/bin/Debug/net8.0/Test_ASPA005_3.dll
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/bin/Debug/net8.0/Test_ASPA005_3.pdb
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/obj/Debug/net8.0/Test_ASPA005_3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/obj/Debug/net8.0/Test_ASPA005_3.AssemblyInfoInputs.cache
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/obj/Debug/net8.0/Test_ASPA005_3.AssemblyInfo.cs
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/obj/Debug/net8.0/Test_ASPA005_3.csproj.CoreCompileInputs.cache
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/obj/Debug/net8.0/Test_ASPA005_3.dll
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/obj/Debug/net8.0/refint/Test_ASPA005_3.dll
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/obj/Debug/net8.0/Test_ASPA005_3.pdb
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/obj/Debug/net8.0/Test_ASPA005_3.genruntimeconfig.cache
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/Test_ASPA005_3/obj/Debug/net8.0/ref/Test_ASPA005_3.dll
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\bin\Debug\net8.0\Test_ASPA005_3.exe
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\bin\Debug\net8.0\Test_ASPA005_3.deps.json
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\bin\Debug\net8.0\Test_ASPA005_3.runtimeconfig.json
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\bin\Debug\net8.0\Test_ASPA005_3.dll
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\bin\Debug\net8.0\Test_ASPA005_3.pdb
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\obj\Debug\net8.0\Test_ASPA005_3.GeneratedMSBuildEditorConfig.editorconfig
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\obj\Debug\net8.0\Test_ASPA005_3.AssemblyInfoInputs.cache
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\obj\Debug\net8.0\Test_ASPA005_3.AssemblyInfo.cs
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\obj\Debug\net8.0\Test_ASPA005_3.csproj.CoreCompileInputs.cache
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\obj\Debug\net8.0\Test_ASPA005_3.dll
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\obj\Debug\net8.0\refint\Test_ASPA005_3.dll
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\obj\Debug\net8.0\Test_ASPA005_3.pdb
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\obj\Debug\net8.0\Test_ASPA005_3.genruntimeconfig.cache
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\Test_ASPA005_3\obj\Debug\net8.0\ref\Test_ASPA005_3.dll

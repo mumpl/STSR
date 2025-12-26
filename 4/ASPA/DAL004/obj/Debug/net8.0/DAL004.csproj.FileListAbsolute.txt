@@ -1,0 +1,11 @@
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\bin\Debug\net8.0\DAL004.deps.json
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\bin\Debug\net8.0\DAL004.dll
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\bin\Debug\net8.0\DAL004.pdb
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\obj\Debug\net8.0\DAL004.GeneratedMSBuildEditorConfig.editorconfig
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\obj\Debug\net8.0\DAL004.AssemblyInfoInputs.cache
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\obj\Debug\net8.0\DAL004.AssemblyInfo.cs
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\obj\Debug\net8.0\DAL004.csproj.CoreCompileInputs.cache
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\obj\Debug\net8.0\DAL004.dll
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\obj\Debug\net8.0\refint\DAL004.dll
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\obj\Debug\net8.0\DAL004.pdb
+D:\УЧЁБА\3 курс\СТСР\4\ASPA\DAL004\obj\Debug\net8.0\ref\DAL004.dll

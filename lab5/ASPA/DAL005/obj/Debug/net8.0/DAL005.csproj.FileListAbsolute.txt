@@ -1,0 +1,22 @@
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/bin/Debug/net8.0/DAL005.deps.json
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/bin/Debug/net8.0/DAL005.dll
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/bin/Debug/net8.0/DAL005.pdb
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/obj/Debug/net8.0/DAL005.GeneratedMSBuildEditorConfig.editorconfig
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/obj/Debug/net8.0/DAL005.AssemblyInfoInputs.cache
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/obj/Debug/net8.0/DAL005.AssemblyInfo.cs
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/obj/Debug/net8.0/DAL005.csproj.CoreCompileInputs.cache
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/obj/Debug/net8.0/DAL005.dll
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/obj/Debug/net8.0/refint/DAL005.dll
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/obj/Debug/net8.0/DAL005.pdb
+/Users/qdenism/Desktop/СТРВП/lab5/ASPA/DAL005/obj/Debug/net8.0/ref/DAL005.dll
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\bin\Debug\net8.0\DAL005.deps.json
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\bin\Debug\net8.0\DAL005.dll
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\bin\Debug\net8.0\DAL005.pdb
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\obj\Debug\net8.0\DAL005.GeneratedMSBuildEditorConfig.editorconfig
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\obj\Debug\net8.0\DAL005.AssemblyInfoInputs.cache
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\obj\Debug\net8.0\DAL005.AssemblyInfo.cs
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\obj\Debug\net8.0\DAL005.csproj.CoreCompileInputs.cache
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\obj\Debug\net8.0\DAL005.dll
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\obj\Debug\net8.0\refint\DAL005.dll
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\obj\Debug\net8.0\DAL005.pdb
+D:\УЧЁБА\3 курс\СТСР\lab5\ASPA\DAL005\obj\Debug\net8.0\ref\DAL005.dll

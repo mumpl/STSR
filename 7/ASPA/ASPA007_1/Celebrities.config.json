@@ -1,0 +1,7 @@
+{
+  "Celebrities": {
+    "PhotosRequestPath": "/Photos",
+    "PhotosFolder": "D:\\УЧЁБА\\3 курс\\СТСР\\7\\ASPA\\ASPA007_1\\wwwroot\\Photos",
+    "ConnectionString": "Data Source=LAPTOP; Initial Catalog=LES28X; TrustServerCertificate=True; Integrated Security=True;"
+  }
+}

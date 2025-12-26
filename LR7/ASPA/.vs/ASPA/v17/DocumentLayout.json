@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0427\u0401\u0411\u0410\\3 \u043A\u0443\u0440\u0441\\\u0421\u0422\u0421\u0420\\LR7\\ASPA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{829C4403-142D-4F7D-AE21-A2CE369A8785}|ASPA007_1\\ASPA007_1.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0441\u0442\u0441\u0440\\lr7\\aspa\\aspa007_1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{829C4403-142D-4F7D-AE21-A2CE369A8785}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{829C4403-142D-4F7D-AE21-A2CE369A8785}|ASPA007_1\\ASPA007_1.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0441\u0442\u0441\u0440\\lr7\\aspa\\aspa007_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{829C4403-142D-4F7D-AE21-A2CE369A8785}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{829C4403-142D-4F7D-AE21-A2CE369A8785}|ASPA007_1\\ASPA007_1.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0441\u0442\u0441\u0440\\lr7\\aspa\\aspa007_1\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{829C4403-142D-4F7D-AE21-A2CE369A8785}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{829C4403-142D-4F7D-AE21-A2CE369A8785}|ASPA007_1\\ASPA007_1.csproj|d:\\\u0443\u0447\u0451\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u0441\u0442\u0441\u0440\\lr7\\aspa\\aspa007_1\\endpointmappings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{829C4403-142D-4F7D-AE21-A2CE369A8785}|ASPA007_1\\ASPA007_1.csproj|solutionrelative:aspa007_1\\endpointmappings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\3 \u043A\u0443\u0440\u0441\\\u0421\u0422\u0421\u0420\\LR7\\ASPA\\ASPA007_1\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ASPA007_1\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\3 \u043A\u0443\u0440\u0441\\\u0421\u0422\u0421\u0420\\LR7\\ASPA\\ASPA007_1\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ASPA007_1\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-11T22:09:10.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\3 \u043A\u0443\u0440\u0441\\\u0421\u0422\u0421\u0420\\LR7\\ASPA\\ASPA007_1\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\ServiceExtensions.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\3 \u043A\u0443\u0440\u0441\\\u0421\u0422\u0421\u0420\\LR7\\ASPA\\ASPA007_1\\ServiceExtensions.cs",
+              "RelativeToolTip": "ASPA007_1\\ServiceExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:03:05.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EndpointMappings.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\3 \u043A\u0443\u0440\u0441\\\u0421\u0422\u0421\u0420\\LR7\\ASPA\\ASPA007_1\\EndpointMappings.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\EndpointMappings.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\3 \u043A\u0443\u0440\u0441\\\u0421\u0422\u0421\u0420\\LR7\\ASPA\\ASPA007_1\\EndpointMappings.cs",
+              "RelativeToolTip": "ASPA007_1\\EndpointMappings.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAuwHMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:01:18.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u0427\u0401\u0411\u0410\\3 \u043A\u0443\u0440\u0441\\\u0421\u0422\u0421\u0420\\LR7\\ASPA\\ASPA007_1\\Program.cs",
+              "RelativeDocumentMoniker": "ASPA007_1\\Program.cs",
+              "ToolTip": "D:\\\u0423\u0427\u0401\u0411\u0410\\3 \u043A\u0443\u0440\u0441\\\u0421\u0422\u0421\u0420\\LR7\\ASPA\\ASPA007_1\\Program.cs",
+              "RelativeToolTip": "ASPA007_1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T19:47:56.823Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 362,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

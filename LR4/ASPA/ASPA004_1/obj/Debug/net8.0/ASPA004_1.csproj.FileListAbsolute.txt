@@ -1,0 +1,66 @@
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\appsettings.Development.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\appsettings.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.staticwebassets.endpoints.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.exe
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.deps.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.runtimeconfig.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.dll
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.pdb
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\DAL004.dll
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\DAL004.pdb
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.csproj.AssemblyReference.cache
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.AssemblyInfoInputs.cache
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.AssemblyInfo.cs
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.csproj.CoreCompileInputs.cache
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.MvcApplicationPartsAssemblyInfo.cache
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\scopedcss\bundle\ASPA004_1.styles.css
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\staticwebassets.build.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\staticwebassets.development.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.csproj.Up2Date
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.dll
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\refint\ASPA004_1.dll
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.pdb
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.genruntimeconfig.cache
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ref\ASPA004_1.dll
+D:\Университет\3 курс\5 сем\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\Celebrities\Celebrities.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\appsettings.Development.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\appsettings.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\Celebrities\Celebrities.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.staticwebassets.endpoints.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.exe
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.deps.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.runtimeconfig.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.dll
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\ASPA004_1.pdb
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\DAL004.dll
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\bin\Debug\net8.0\DAL004.pdb
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.csproj.AssemblyReference.cache
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.GeneratedMSBuildEditorConfig.editorconfig
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.AssemblyInfoInputs.cache
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.AssemblyInfo.cs
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.csproj.CoreCompileInputs.cache
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.MvcApplicationPartsAssemblyInfo.cache
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\scopedcss\bundle\ASPA004_1.styles.css
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\staticwebassets.build.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\staticwebassets.development.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.csproj.Up2Date
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.dll
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\refint\ASPA004_1.dll
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.pdb
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ASPA004_1.genruntimeconfig.cache
+D:\УЧЁБА\3 курс\СТСР\LR4\ASPA\ASPA004_1\obj\Debug\net8.0\ref\ASPA004_1.dll

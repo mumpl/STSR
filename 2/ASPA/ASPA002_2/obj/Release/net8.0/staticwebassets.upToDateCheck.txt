@@ -1,0 +1,4 @@
+wwwroot\calc.js
+wwwroot\index.css
+wwwroot\Neumann.html
+wwwroot\Picture\Neuman.jpg
